@@ -7,3 +7,4 @@ langchain-core
 openai
 python-dotenv
 langchain_mcp_adapters
+deepeval[inspect]

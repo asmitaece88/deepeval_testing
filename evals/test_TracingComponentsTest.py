@@ -12,7 +12,7 @@ from agent_instrumented import support_agent as _support_agent
 
 #Trace have expected values and actual values
 @observe(name="support_agent")
-def support_agent(user_input: str) -> str:
+def support_agent_tracing(user_input: str) -> str:
     golden = get_current_golden()
     if golden:
         if golden.expected_tools:
@@ -37,7 +37,9 @@ dataSet = EvaluationDataset(goldens= [
            expected_tools=[ToolCall(name="get_refund_policy")])
 ])
 
+##for iterating the golden data sets    
 
 for golden in dataSet.evals_iterator(metrics =[task_completion,tool_correctness]):
-    support_agent(golden.input)
+    print("\n the support agent golden input ")
+    support_agent_tracing(golden.input)
 
