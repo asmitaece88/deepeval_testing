@@ -1,6 +1,9 @@
 ### for checking the various test cases
 
-## 1.
+## 1. Running 1st golden test  test  showcasing Taskcompletion metric
+To certify an agent  we need   any one of multipe of below metrics 
+![alt text](image-4.png)
+
 File: `evals/test_TaskCompletion.py`
 
 **Concept:** Task Completion checks whether the agent actually did what the user asked.
@@ -43,10 +46,4 @@ Each run makes paid calls to both Anthropic and OpenAI.
 - The agent should say the order is **Shipped** with ETA **2026-05-13**
 - The score can vary slightly between runs because the judge is an LLM
 
-#### Common problems
-| Problem | Fix |
-|---|---|
-| `ModuleNotFoundError` | Activate `.venv`, then install the requirements |
-| `Activate.ps1` is blocked | Run `Set-ExecutionPolicy -Scope Process RemoteSigned`, then activate again |
-| API key or authentication error | Check the keys in `.env` |
-| MCP server / connection error at startup | Activate `.venv` first; the agent starts `mcp_server.py` using `python` |
+
