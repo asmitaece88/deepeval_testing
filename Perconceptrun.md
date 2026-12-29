@@ -63,7 +63,7 @@ python evals/test_TaskCompletion.py
 
 ![alt text](image-2.png)
 
-![alt text](image-3.png)
+
 
 #### Reading the result
 - Score 0.7 or higher: pass
